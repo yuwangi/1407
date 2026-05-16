@@ -1,0 +1,15 @@
+---------------------------------------------------
+Starting Lua AST Tests
+---------------------------------------------------
+Running test: Assignment... PASSED
+Running test: Arithmetic... PASSED
+Running test: If Statement... PASSED
+Running test: While Loop... PASSED
+Running test: Function Def... PASSED
+Running test: Local Func... PASSED
+Running test: Table... PASSED
+Running test: Function Call... PASSED
+---------------------------------------------------
+Tests Completed: 8/8 passed.
+---------------------------------------------------
+SUCCESS: All tests passed!
